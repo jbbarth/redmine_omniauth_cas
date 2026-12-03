@@ -51,6 +51,7 @@ jobs:
           sudo apt-get update && sudo apt-get install --yes --quiet
           build-essential
           libpq-dev
+          imagemagick
           subversion
 
       - name: Setup Ruby
