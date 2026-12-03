@@ -1,13 +1,16 @@
-name: Tests 7.0.3
+name: Tests 7.0.4
 
 env:
   PLUGIN_NAME: redmine_omniauth_cas
-  REDMINE_VERSION: 7.0.3
+  REDMINE_VERSION: 7.0.4
   RAILS_ENV: test
 
 on:
   push:
   pull_request:
+
+permissions:
+  contents: read
 
 jobs:
   test:
